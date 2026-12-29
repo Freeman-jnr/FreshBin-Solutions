@@ -1,0 +1,83 @@
+.ff-land {
+  background-color: black;
+  position: relative;
+  overflow: hidden;
+  margin: auto;
+  color: white;
+}
+
+.ff-land::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url('/images/FreshBin Truck with Vibrant Graphic Design.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.65;
+  transition: all 0.5s ease;
+  z-index: 1;
+}
+
+.ff-land:hover::before {
+  filter: blur(5px);
+  opacity: 0.5;
+}
+
+.first-land {
+  position: relative;
+  z-index: 2;
+  opacity: 1;
+  padding: 5rem;
+  height: fit-content;
+  border-radius: 15px;
+}
+
+.sub-lead {
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+/* Match narrower centered pricing cards & FAQ layout */
+.pricing-page .pricing-plans-grid {
+    max-width: 880px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.pricing-page .pricing-faq-wrap {
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.pricing-page .pricing-card-v2 {
+    padding: 2rem;
+}
+
+.pricing-page .pricing-card-popular {
+    transform: none;
+    animation: none;
+}
+
+.pricing-page .accordion-button {
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+}
+
+.pricing-page .accordion-body {
+    padding: 1rem 1.25rem;
+}
+
+@media (max-width: 767px) {
+    .pricing-page .pricing-plans-grid {
+        grid-template-columns: 1fr;
+    }
+}
